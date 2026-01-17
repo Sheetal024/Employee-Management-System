@@ -1,5 +1,6 @@
 package com.mypackage;
 public class Query {
+   public static final String showTables = "show tables";
    public  static final String insert ="INSERT INTO employee VALUES (?,?,?,?) " ;
    public  static final String update ="UPDATE employee SET name= ?,emailid=?,salary =? WHERE id =?";
    public  static final String delete = "DELETE FROM employee WHERE ID =?";
